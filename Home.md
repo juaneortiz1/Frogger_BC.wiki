@@ -19,7 +19,8 @@ El juego original de Frogger fue desarrollado en 1981 por Konami. En el juego, l
 #### Problema que se resuelve
 
 Este proyecto busca modernizar el clásico juego de Frogger, introduciendo un modo multijugador que permite a varios jugadores competir entre sí en tiempo real. Este enfoque no solo revitaliza el interés en el juego, sino que también proporciona una plataforma para interactuar y competir de manera más dinámica.
-![image](https://github.com/juaneortiz1/Frogger_BC/assets/97971732/3a40ce91-a1c9-40eb-9565-43dba1b20075)
+
+![image](https://github.com/juaneortiz1/Frogger_BC/assets/97971732/ef12d043-f9f2-4ab0-961a-ccf709d508ff)
 
 
 
