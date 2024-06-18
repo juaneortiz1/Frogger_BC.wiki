@@ -3,15 +3,24 @@
 ### Autor
 Juan Esteban Ortiz Pastrana
 
+![_09b739ae-ca38-4e99-8ec7-befc09ef1daa](https://github.com/juaneortiz1/Frogger_BC/assets/97971732/e5573db3-dfa3-4c92-b551-447b6e143f9f)
+
+
 ### Resumen
 Frogger Battle Royale es una adaptación del clásico juego Frogger con la particularidad de ser multijugador. Hasta 10 ranas pueden jugar simultáneamente, y el objetivo es cruzar la carretera y el río tantas veces como sea posible. El jugador que logre cruzar más veces gana la partida. Las ranas no pueden posicionarse en un lugar ocupado por otra rana.
 
 ### Descripción
 #### Antecedentes
+![image](https://github.com/juaneortiz1/Frogger_BC/assets/97971732/701ec9e0-2e3c-4553-99cc-eee460dae1c1)
+
 El juego original de Frogger fue desarrollado en 1981 por Konami. En el juego, los jugadores controlan una rana que debe cruzar una carretera y un río para llegar a su hogar. El desafío radica en evitar los obstáculos y coordinar los movimientos para llegar al destino.
 
+
 #### Problema que se resuelve
+
 Este proyecto busca modernizar el clásico juego de Frogger, introduciendo un modo multijugador que permite a varios jugadores competir entre sí en tiempo real. Este enfoque no solo revitaliza el interés en el juego, sino que también proporciona una plataforma para interactuar y competir de manera más dinámica.
+
+![image](https://github.com/juaneortiz1/Frogger_BC/assets/97971732/605d8091-fdbc-461a-8ae5-590b689be28f)
 
 #### Tecnologías utilizadas
 - **Maven**: Para la gestión del proyecto y sus dependencias.
