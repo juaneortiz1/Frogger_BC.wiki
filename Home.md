@@ -1,7 +1,7 @@
 ## Frogger Battle Royale
 
 ### Autor
-Juan Esteban Ortiz Pastra
+Juan Esteban Ortiz Pastrana
 
 ### Resumen
 Frogger Battle Royale es una adaptación del clásico juego Frogger con la particularidad de ser multijugador. Hasta 10 ranas pueden jugar simultáneamente, y el objetivo es cruzar la carretera y el río tantas veces como sea posible. El jugador que logre cruzar más veces gana la partida. Las ranas no pueden posicionarse en un lugar ocupado por otra rana.
