@@ -1,4 +1,4 @@
-## Título: Frogger Battle Royale
+## Frogger Battle Royale
 
 ### Autor
 Juan Esteban Ortiz Pastra
