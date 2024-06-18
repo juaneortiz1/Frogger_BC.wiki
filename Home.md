@@ -15,6 +15,8 @@ Este proyecto busca modernizar el clásico juego de Frogger, introduciendo un mo
 
 #### Tecnologías utilizadas
 - **Maven**: Para la gestión del proyecto y sus dependencias.
+- **Java**: Manejo de la logica del proyecto
+- **Azure**: Despliegue de la aplicacion
 - **Java FX**: Para el desarrollo de la interfaz gráfica.
 - **Patrón de diseño Factory Method**: Para la creación de objetos del juego.
 - **Modelo-Vista-Controlador (MVC)**: Para organizar el código de manera modular y mantenible.
@@ -22,8 +24,6 @@ Este proyecto busca modernizar el clásico juego de Frogger, introduciendo un mo
 #### Diagramas
 incluir diagramas UML que describan la estructura del proyecto
 
-
-Claro, aquí tienes más historias de usuario que puedes incluir en tu wiki para cubrir más aspectos de tu proyecto:
 
 ### Historias de Usuario
 
