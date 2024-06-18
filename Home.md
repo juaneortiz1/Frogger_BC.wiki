@@ -82,27 +82,7 @@ Para controlar el tiempo de juego y declarar un ganador.
 - El host debe poder terminar la partida en cualquier momento.
 - Al finalizar la partida, el sistema debe mostrar un resumen con las puntuaciones finales y declarar al ganador.
 
-#### Personalización de Ranas
-**Descripción:**
-Como Jugador
-Quiero poder personalizar el aspecto de mi rana
-Para diferenciarme de otros jugadores y hacer el juego más divertido.
 
-**Criterios de Aceptación:**
-- El sistema debe permitir a los jugadores seleccionar colores y patrones para sus ranas.
-- La personalización debe ser visible para todos los jugadores en la partida.
-- La interfaz debe proporcionar opciones de personalización antes de que comience la partida.
-
-#### Guardar y Cargar Progreso
-**Descripción:**
-Como Jugador
-Quiero poder guardar mi progreso y cargarlo más tarde
-Para continuar jugando desde donde lo dejé.
-
-**Criterios de Aceptación:**
-- El sistema debe permitir a los jugadores guardar su progreso en cualquier momento.
-- El progreso guardado debe incluir la puntuación y la posición actual de la rana.
-- Los jugadores deben poder cargar su progreso desde el menú principal.
 
 
 ### Criterios de evaluación
