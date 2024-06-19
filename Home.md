@@ -32,7 +32,10 @@ Este proyecto busca modernizar el clásico juego de Frogger, introduciendo un mo
 - **Modelo-Vista-Controlador (MVC)**: Para organizar el código de manera modular y mantenible.
 
 #### Diagramas
-incluir diagramas UML que describan la estructura del proyecto
+
+![image](https://github.com/juaneortiz1/Frogger_BC/assets/97971732/5cb4c700-fc16-4ec9-b691-7df64f39fdee)
+
+
 
 
 ### Historias de Usuario
