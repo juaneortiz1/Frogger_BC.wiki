@@ -34,8 +34,8 @@ Este proyecto busca modernizar el clásico juego de Frogger, introduciendo un mo
 #### Diagramas
 
 ![image](https://github.com/juaneortiz1/Frogger_BC/assets/97971732/5cb4c700-fc16-4ec9-b691-7df64f39fdee)
-
-
+![image](https://github.com/juaneortiz1/Frogger_BC/assets/97971732/cfee0df0-07e6-48b4-9ab0-8556020cce18)
+![image](https://github.com/juaneortiz1/Frogger_BC/assets/97971732/22b3c06f-b83c-468b-b9a5-8fb390c8c252)
 
 
 ### Historias de Usuario
