@@ -1,7 +1,3 @@
-Here's the translation of your wiki content to English:
-
----
-
 ## Frogger Battle Royale
 
 ### Author
@@ -31,68 +27,131 @@ This project aims to modernize the classic Frogger game by introducing a multipl
 #### Technologies Used
 - **Maven**: Project management and dependency management.
 - **Java**: Handling the project's logic.
-- **Azure**: Deployment of the application.
-- **Java FX**: Development of the graphical interface.
-- **Factory Method Design Pattern**: For creating game objects.
+- **AWS**: Deployment of the application.
+- **REACT**: Development of the graphical interface.
+- **MongoDB**: No Sql Data Bases.
 - **Model-View-Controller (MVC)**: Organizing code in a modular and maintainable manner.
 
 
 ### User Stories
 
-#### Check Score
+# User Stories
+
+## Move Frog
+
 **Description:**
-As a Player,
-I want to be able to check my current score
-To track my progress and compare myself with other players.
+As a Player,  
+I want to be able to move my frog  
+To navigate across the game area.
 
 **Acceptance Criteria:**
-- The system should allow the player to view their current score at any time during the game.
-- The score should update in real-time as the player crosses the road and river.
-- The interface should display a scoreboard with scores of all players.
+- The player should be able to move their frog using keyboard controls.
+- The frog should move in response to user inputs (e.g., arrow keys).
 
-#### Join Ongoing Game
+## Die from Collision
+
 **Description:**
-As a Player,
-I want to be able to join an ongoing game
-To play with my friends and join them.
+As a Player,  
+I want my frog to die if it collides with a car  
+To reflect the game’s rules and consequences.
+
+**Acceptance Criteria:**
+- The frog should be reset to the starting position if it collides with a car.
+- The score should decrease by 1 when the frog dies.
+- The game should indicate that the frog has died and is being reset.
+
+## Decrease Global Score
+
+**Description:**
+As a Player,  
+I want the global score to decrease when I die  
+To track player progress and challenge.
+
+**Acceptance Criteria:**
+- The score should decrease by 1 each time a frog dies.
+- The updated score should be reflected in the game interface.
+
+## Register User
+
+**Description:**
+As a User,  
+I want to be able to register for an account  
+To access the game and save my progress.
+
+**Acceptance Criteria:**
+- The system should allow users to create a new account with a username and password.
+- The registration process should validate input and handle errors.
+
+## Log In
+
+**Description:**
+As a User,  
+I want to be able to log in to my account  
+To start playing the game and track my scores.
+
+**Acceptance Criteria:**
+- The system should allow users to log in with their username and password.
+- Successful login should redirect the user to the game or main menu.
+
+## Step on Lily Pad and Get Points
+
+**Description:**
+As a Player,  
+I want to gain points when my frog steps on a lily pad  
+To reward successful gameplay and progress.
+
+**Acceptance Criteria:**
+- The frog should receive a score increase of 100 points when it steps on a lily pad.
+- The score should be updated and displayed in real-time.
+
+## Join Ongoing Game
+
+**Description:**
+As a Player,  
+I want to be able to join an ongoing game  
+To play with friends or other players.
 
 **Acceptance Criteria:**
 - The system should allow players to join ongoing games with up to 10 players.
-- New players should start with a score of zero.
-- The interface should clearly indicate when the player has joined an ongoing game.
+- New players should start with a default score of 5000.
+- The interface should indicate the player’s status in the game.
 
-#### Host a Game
+## Host a Game
+
 **Description:**
-As a Player,
-I want to be able to host a game
-To invite other players and control the game settings.
+As a Player,  
+I want to be able to host a new game  
+To invite others and set up game parameters.
 
 **Acceptance Criteria:**
-- The system should allow a player to create a new game and become the host.
+- The system should allow a player to create and host a new game.
 - The host should be able to invite other players to join the game.
-- The interface should clearly indicate who is the host of the game.
+- The interface should indicate who the host is.
 
-#### Configure Game Parameters (Difficulty)
+## Configure Game Parameters (Difficulty)
+
 **Description:**
-As a Host,
-I want to be able to modify game parameters (easy, medium, hard mode)
-To adjust the difficulty and enhance the gaming experience.
+As a Host,  
+I want to configure game parameters such as difficulty  
+To adjust the game experience for all players.
 
 **Acceptance Criteria:**
-- The system should allow the host to select the difficulty level before the game starts.
-- Difficulty modes should adjust the speed of obstacles and other game parameters.
-- The interface should clearly reflect the selected difficulty.
+- The host should be able to select the game difficulty level (easy, medium, hard).
+- Difficulty settings should impact game elements such as obstacle speed.
+- The selected difficulty should be visible in the game settings.
 
-#### Start and End Game
+## Start and End Game
+
 **Description:**
-As a Host,
-I want to be able to start and end the game
-To control the game time and declare a winner.
+As a Host,  
+I want to be able to start and end the game  
+To manage the game session and determine the winner.
 
 **Acceptance Criteria:**
-- The host should have a button to start the game once all players are ready.
+- The host should have the ability to start the game when all players are ready.
 - The host should be able to end the game at any time.
-- After the game ends, the system should display a summary with final scores and declare the winner.
+- After the game ends, a summary with final scores and the winner should be displayed.
+
 
 ### Evaluation Criteria
 - **Originality**: The game introduces an innovative multiplayer mode for a classic game.
