@@ -18,6 +18,19 @@ The original Frogger game was developed in 1981 by Konami. In the game, players 
 
 ![image](https://github.com/juaneortiz1/Frogger_BC/assets/97971732/f6e436f4-4f48-4395-9e12-551ac49f5a6b)
 
+#### Deployment Diagram
+
+![image](https://github.com/user-attachments/assets/af899a8a-cf99-471d-9a1b-07ca0195bcbc)
+
+#### Component Diagram
+
+![image](https://github.com/user-attachments/assets/3d2ebd8d-4f53-4adc-8319-2cd9798b43a6)
+
+#### Arquitecture
+
+![image](https://github.com/user-attachments/assets/05897601-ba21-4901-bda6-95897afd6e6e)
+
+
 #### Problem Solved
 
 This project aims to modernize the classic Frogger game by introducing a multiplayer mode that allows multiple players to compete in real-time. This approach not only revitalizes interest in the game but also provides a platform for more dynamic interaction and competition.
