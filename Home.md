@@ -41,6 +41,7 @@ This project aims to modernize the classic Frogger game by introducing a multipl
 - **Maven**: Project management and dependency management.
 - **Java**: Handling the project's logic.
 - **AWS**: Deployment of the application.
+- **Azure**: Deployment of the application.
 - **REACT**: Development of the graphical interface.
 - **MongoDB**: No Sql Data Bases.
 - **Model-View-Controller (MVC)**: Organizing code in a modular and maintainable manner.
